@@ -1,0 +1,298 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the apx_gui package.
+# stojkovskistefan <stefanstojkovski@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: apx_gui\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-06-20 23:34+0530\n"
+"PO-Revision-Date: 2026-11-30 00:51+0000\n"
+"Last-Translator: stojkovskistefan <stefanstojkovski@gmail.com>\n"
+"Language-Team: Macedonian <https://hosted.weblate.org/projects/vanilla-os/"
+"apx-gui/mk/>\n"
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
+
+#: data/org.vanillaos.ApxGUI.desktop.in:3
+msgid "Apx"
+msgstr "Apx"
+
+#: data/org.vanillaos.ApxGUI.appdata.xml.in:7
+msgid "A frontend in GTK 4 and Libadwaita for Apx."
+msgstr "Графички интерфејс за Apx во GTK 4 и Libadwaita."
+
+#: apx_gui/gtk/create-pkgmanager.ui:6 apx_gui/gtk/sidebar.ui:93
+msgid "New Package Manager"
+msgstr "Нов менаџер за пакети"
+
+#: apx_gui/gtk/create-pkgmanager.ui:23 apx_gui/gtk/create-stack.ui:23
+#: apx_gui/gtk/create-subsystem.ui:23
+msgid "Cancel"
+msgstr "Откажи"
+
+#: apx_gui/gtk/create-pkgmanager.ui:28 apx_gui/gtk/create-stack.ui:28
+#: apx_gui/gtk/create-subsystem.ui:28
+msgid "Create"
+msgstr "Создај"
+
+#: apx_gui/gtk/create-pkgmanager.ui:41 apx_gui/gtk/tab-pkgmanager.ui:24
+#: apx_gui/gtk/tab-stack.ui:24 apx_gui/gtk/tab-subsystem.ui:15
+msgid "Details"
+msgstr "Детали"
+
+#: apx_gui/gtk/create-pkgmanager.ui:44 apx_gui/gtk/create-stack.ui:44
+#: apx_gui/gtk/create-subsystem.ui:44
+msgid "Name"
+msgstr "Име"
+
+#: apx_gui/gtk/create-pkgmanager.ui:49 apx_gui/gtk/tab-pkgmanager.ui:27
+msgid "Need Sudo"
+msgstr "Потребен е sudo"
+
+#: apx_gui/gtk/create-pkgmanager.ui:70
+msgid "Commands"
+msgstr "Наредби"
+
+#: apx_gui/gtk/create-pkgmanager.ui:73 apx_gui/gtk/tab-pkgmanager.ui:57
+msgid "Autoremove"
+msgstr "Автоматско отстранување"
+
+#: apx_gui/gtk/create-pkgmanager.ui:78 apx_gui/gtk/tab-pkgmanager.ui:63
+msgid "Clean"
+msgstr "Исчисти"
+
+#: apx_gui/gtk/create-pkgmanager.ui:83 apx_gui/gtk/tab-pkgmanager.ui:69
+msgid "Install"
+msgstr "Инсталирај"
+
+#: apx_gui/gtk/create-pkgmanager.ui:88 apx_gui/gtk/tab-pkgmanager.ui:75
+msgid "List"
+msgstr "Список"
+
+#: apx_gui/gtk/create-pkgmanager.ui:93 apx_gui/gtk/tab-pkgmanager.ui:81
+msgid "Purge"
+msgstr "Целосно отстрани"
+
+#: apx_gui/gtk/create-pkgmanager.ui:98 apx_gui/gtk/tab-pkgmanager.ui:87
+msgid "Remove"
+msgstr "Отстрани"
+
+#: apx_gui/gtk/create-pkgmanager.ui:103 apx_gui/gtk/tab-pkgmanager.ui:93
+msgid "Search"
+msgstr "Барај"
+
+#: apx_gui/gtk/create-pkgmanager.ui:108 apx_gui/gtk/tab-pkgmanager.ui:99
+msgid "Show"
+msgstr "Прикажи"
+
+#: apx_gui/gtk/create-pkgmanager.ui:113 apx_gui/gtk/tab-pkgmanager.ui:105
+msgid "Update"
+msgstr "Ажурирај"
+
+#: apx_gui/gtk/create-pkgmanager.ui:118 apx_gui/gtk/tab-pkgmanager.ui:111
+msgid "Upgrade"
+msgstr "Надгради"
+
+#: apx_gui/gtk/create-pkgmanager.ui:144
+msgid "Creating Package Manager"
+msgstr "Се создава менаџер за пакети"
+
+#: apx_gui/gtk/create-pkgmanager.ui:145
+msgid "Please wait while the package manager is being created"
+msgstr "Почекајте додека се создава менаџерот за пакети"
+
+#: apx_gui/gtk/create-pkgmanager.ui:169
+msgid "An Error Occurred"
+msgstr "Настана грешка"
+
+#: apx_gui/gtk/create-pkgmanager.ui:170
+msgid "An error occurred while creating the package manager"
+msgstr "Настана грешка при создавањето на менаџерот за пакети"
+
+#: apx_gui/gtk/create-pkgmanager.ui:174 apx_gui/gtk/create-stack.ui:148
+#: apx_gui/gtk/create-subsystem.ui:144
+msgid "Close"
+msgstr "Затвори"
+
+#: apx_gui/gtk/create-stack.ui:6 apx_gui/gtk/sidebar.ui:89
+msgid "New Stack"
+msgstr "Нов стек"
+
+#: apx_gui/gtk/create-stack.ui:49 apx_gui/gtk/tab-stack.ui:27
+msgid "Base"
+msgstr "Основа"
+
+#: apx_gui/gtk/create-stack.ui:54 apx_gui/gtk/tab-stack.ui:38
+#: apx_gui/gtk/tab-subsystem.ui:38
+msgid "Package Manager"
+msgstr "Менаџер за пакети"
+
+#: apx_gui/gtk/create-stack.ui:80
+msgid "Add Package"
+msgstr "Додај пакет"
+
+#: apx_gui/gtk/create-stack.ui:92
+msgid "New Package"
+msgstr "Нов пакет"
+
+#: apx_gui/gtk/create-stack.ui:119
+msgid "Please wait while the stack is being created"
+msgstr "Почекајте додека се создава стекот"
+
+#: apx_gui/gtk/create-stack.ui:144
+msgid "An error occurred while creating the stack"
+msgstr "Настана грешка при создавањето на стекот"
+
+#: apx_gui/gtk/create-subsystem.ui:6 apx_gui/gtk/sidebar.ui:85
+msgid "New Subsystem"
+msgstr "Нов подсистем"
+
+#: apx_gui/gtk/create-subsystem.ui:49 apx_gui/gtk/tab-subsystem.ui:28
+msgid "Stack"
+msgstr "Стек"
+
+#: apx_gui/gtk/create-subsystem.ui:78
+msgid "Creating Subsystem"
+msgstr "Се создава подсистем"
+
+#: apx_gui/gtk/create-subsystem.ui:79
+msgid "Please wait while the subsystem is being created"
+msgstr "Почекајте додека се создава подсистемот"
+
+#: apx_gui/gtk/create-subsystem.ui:92
+msgid "Show Console Output"
+msgstr "Прикажи излез од конзолата"
+
+#: apx_gui/gtk/create-subsystem.ui:140
+msgid "An error occurred while creating the subsystem"
+msgstr "Настана грешка при создавањето на подсистемот"
+
+#: apx_gui/gtk/editor.ui:12
+msgid "Start or Open a Subsystem"
+msgstr "Стартувајте или отворете подсистем"
+
+#: apx_gui/gtk/editor.ui:13
+msgid "Start by opening a subsystem, stack or package manager on the left"
+msgstr ""
+"Започнете со отворање подсистем, стек или менаџер за пакети од левата страна"
+
+#: apx_gui/gtk/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Општо"
+
+#: apx_gui/gtk/help-overlay.ui:14
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Прикажи кратенки"
+
+#: apx_gui/gtk/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Излези"
+
+#: apx_gui/gtk/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Create"
+msgstr "Создај"
+
+#: apx_gui/gtk/help-overlay.ui:29
+msgctxt "shortcut window"
+msgid "New Subsystem"
+msgstr "Нов подсистем"
+
+#: apx_gui/gtk/help-overlay.ui:35
+msgctxt "shortcut window"
+msgid "New Stack"
+msgstr "Нов стек"
+
+#: apx_gui/gtk/help-overlay.ui:41
+msgctxt "shortcut window"
+msgid "New Package Manager"
+msgstr "Нов менаџер за пакети"
+
+#: apx_gui/gtk/tab-pkgmanager.ui:13
+msgid "This package manager is built-in and cannot be edited or deleted"
+msgstr "Овој менаџер за пакети е вграден и не може да се уредува или брише"
+
+#: apx_gui/gtk/tab-pkgmanager.ui:42 apx_gui/gtk/tab-stack.ui:49
+msgid "Built-In"
+msgstr "Вграден"
+
+#: apx_gui/gtk/tab-pkgmanager.ui:119 apx_gui/gtk/tab-stack.ui:71
+#: apx_gui/gtk/tab-subsystem.ui:107
+msgid "Destructive Actions"
+msgstr "Неповратни дејства"
+
+#: apx_gui/gtk/tab-pkgmanager.ui:122
+msgid "Delete Package Manager"
+msgstr "Избриши менаџер за пакети"
+
+#: apx_gui/gtk/tab-stack.ui:13
+msgid "This stack is built-in and cannot be edited or deleted"
+msgstr "Овој стек е вграден и не може да се уредува или брише"
+
+#: apx_gui/gtk/tab-stack.ui:59
+msgid "Packages"
+msgstr "Пакети"
+
+#: apx_gui/gtk/tab-stack.ui:74
+msgid "Delete Stack"
+msgstr "Избриши стек"
+
+#: apx_gui/gtk/tab-subsystem.ui:18
+msgid "Status"
+msgstr "Состојба"
+
+#: apx_gui/gtk/tab-subsystem.ui:59
+msgid "Subsystem actions"
+msgstr "Дејства за подсистемот"
+
+#: apx_gui/gtk/tab-subsystem.ui:75
+msgid "Autoremove Packages"
+msgstr "Автоматски отстрани пакети"
+
+#: apx_gui/gtk/tab-subsystem.ui:90
+msgid "Clean Package Manager Cache"
+msgstr "Исчисти кеш на менаџерот за пакети"
+
+#: apx_gui/gtk/tab-subsystem.ui:110
+msgid "Reset Subsystem"
+msgstr "Ресетирај подсистем"
+
+#: apx_gui/gtk/tab-subsystem.ui:125
+msgid "Delete Subsystem"
+msgstr "Избриши подсистем"
+
+#: apx_gui/gtk/tab-subsystem.ui:164
+msgid "Restart Console"
+msgstr "Рестартирај конзола"
+
+#: apx_gui/gtk/tab-subsystem.ui:175
+msgid "Toggle Console"
+msgstr "Прикажи или сокриј конзола"
+
+#: apx_gui/gtk/window-main.ui:53
+msgid "_Keyboard Shortcuts"
+msgstr "_Кратенки на тастатурата"
+
+#: apx_gui/gtk/window-main.ui:57
+msgid "_About Apx GUI"
+msgstr "_За Apx GUI"
+
+#: apx_gui/main.py:82
+msgid "translator_credits"
+msgstr "translator_credits"
+
+#: apx_gui/main.py:87
+msgid "Contributors"
+msgstr "Соработници"
+
+#: apx_gui/main.py:94
+msgid "Tools"
+msgstr "Алатки"
